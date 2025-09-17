@@ -1,5 +1,7 @@
+# v0.0.4 - 2025-09-17
 
-v0.0.3 - 2021-02-08
-===================
+- Update to pyproject.toml format
+
+# v0.0.3 - 2021-02-08
 
 - Use django.db.models.JSONField from Django 3.1 (now minimum requirement)
